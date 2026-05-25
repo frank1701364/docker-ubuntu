@@ -1,0 +1,297 @@
+/* ============================================
+   CERTIFICADOS.CSS — Estilos exclusivos de certificados.html
+   Frank Niler Ambrosio Sanchez | Portfolio
+   ============================================ */
+
+body {
+  background: var(--off);
+  color: var(--text);
+}
+
+/* ── HERO DE LA PÁGINA ── */
+.page-hero {
+  background: linear-gradient(135deg, var(--navy) 0%, #112240 50%, var(--blue) 100%);
+  padding: 55px 40px 45px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.page-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: repeating-linear-gradient(
+    45deg,
+    rgba(255,255,255,0.02) 0px,
+    rgba(255,255,255,0.02) 1px,
+    transparent 1px,
+    transparent 35px
+  );
+}
+
+.page-hero-inner { position: relative; z-index: 1; }
+
+.page-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: rgba(212,168,67,0.12);
+  border: 1px solid rgba(212,168,67,0.35);
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 5px 18px;
+  border-radius: 30px;
+  margin-bottom: 16px;
+}
+
+.page-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  font-weight: 900;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.page-title span {
+  background: linear-gradient(135deg, var(--accent), #f0c870);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.page-sub {
+  color: rgba(255,255,255,0.6);
+  font-size: 1rem;
+  margin-bottom: 25px;
+}
+
+/* Estadísticas del hero */
+.stats-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.stat-pill {
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 12px;
+  padding: 14px 24px;
+  text-align: center;
+}
+
+.stat-pill strong {
+  display: block;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.7rem;
+  font-weight: 900;
+  background: linear-gradient(135deg, var(--accent), #f0c870);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.stat-pill span {
+  font-size: 0.72rem;
+  color: rgba(255,255,255,0.55);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ── BARRA DE FILTROS ── */
+.filter-bar {
+  background: white;
+  border-bottom: 1px solid var(--border);
+  padding: 18px 40px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  position: sticky;
+  top: 62px;
+  z-index: 90;
+  box-shadow: 0 2px 12px rgba(10,22,40,0.06);
+}
+
+.filter-btn {
+  background: var(--off);
+  border: 1px solid var(--border);
+  color: var(--sub);
+  padding: 7px 16px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: var(--accent);
+  color: var(--navy);
+  border-color: var(--accent);
+}
+
+.filter-count {
+  margin-left: auto;
+  font-size: 0.78rem;
+  color: var(--muted);
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* ── CUERPO PRINCIPAL ── */
+.certs-body {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 40px 60px;
+}
+
+/* ── CATEGORÍA ── */
+.cert-category { margin-bottom: 42px; }
+
+.cat-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--border);
+}
+
+.cat-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--navy), var(--blue));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cat-icon i   { color: var(--accent); font-size: 1rem; }
+.cat-title-txt { font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 700; color: var(--navy); }
+
+.cat-count {
+  margin-left: auto;
+  background: rgba(212,168,67,0.12);
+  border: 1px solid rgba(212,168,67,0.3);
+  color: var(--accent);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 10px;
+}
+
+/* ── GRID DE CERTIFICADOS ── */
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+/* ── TARJETA DE CERTIFICADO ── */
+.cert-card {
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(10,22,40,0.07);
+  border-top: 4px solid;
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.25s;
+  display: block;
+  position: relative;
+  cursor: pointer;
+}
+
+.cert-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(10,22,40,0.14);
+}
+
+.cert-card-header {
+  padding: 20px 18px 14px;
+  background: linear-gradient(135deg, rgba(10,22,40,0.03), rgba(30,58,95,0.04));
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.cert-emoji-big { font-size: 2.2rem; line-height: 1; flex-shrink: 0; }
+
+.cert-card-name   { font-size: 0.9rem; font-weight: 700; color: var(--navy); line-height: 1.35; margin-bottom: 3px; }
+.cert-card-issuer { font-size: 0.75rem; font-weight: 600; color: var(--teal); }
+
+.cert-card-body {
+  padding: 12px 18px 16px;
+  border-top: 1px solid var(--border);
+}
+
+.cert-card-id {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  color: var(--muted);
+  margin-bottom: 7px;
+}
+
+/* Badges de estado */
+.cert-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 8px;
+}
+
+.valid     { background: #eafaf1; color: #27ae60; }
+.permanent { background: #eaf3fb; color: #2980b9; }
+.official  { background: #fef9e7; color: #d4a843; }
+.award     { background: #fdf2f8; color: #9b59b6; }
+
+.cert-year-badge {
+  float: right;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  color: var(--muted);
+  background: var(--off);
+  padding: 2px 7px;
+  border-radius: 6px;
+}
+
+/* Overlay al hacer hover */
+.cert-card::after {
+  content: 'Ver certificado →';
+  position: absolute;
+  bottom: -40px;
+  left: 0;
+  right: 0;
+  background: linear-gradient(0deg, rgba(10,22,40,0.92), rgba(10,22,40,0.75));
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-align: center;
+  padding: 10px;
+  transition: bottom 0.25s;
+  letter-spacing: 1px;
+}
+
+.cert-card:hover::after { bottom: 0; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 700px) {
+  .page-hero    { padding: 40px 20px 35px; }
+  .filter-bar   { padding: 14px 20px; }
+  .certs-body   { padding: 25px 20px 50px; }
+  .cert-grid    { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 480px) {
+  .cert-grid { grid-template-columns: 1fr; }
+}
