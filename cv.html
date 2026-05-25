@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV | Frank Niler Ambrosio Sanchez</title>
+
+  <!-- Fuentes -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Sans+3:wght@300;400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Iconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Estilos propios -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/cv.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-brand">F. Ambrosio</div>
+  <div class="nav-links">
+    <a href="index.html"><i class="fas fa-home"></i> Inicio</a>
+    <a href="cv.html" class="active"><i class="fas fa-file-alt"></i> CV</a>
+    <a href="certificados.html"><i class="fas fa-certificate"></i> Certificados</a>
+  </div>
+</nav>
+
+<!-- CV HERO -->
+<div class="cv-hero">
+  <div class="cv-hero-inner">
+
+    <!-- FOTO MEDIANA ANTES DEL NOMBRE -->
+    <div class="cv-photo-wrap">
+      <div class="cv-photo" id="cvPhotoBtn">
+        <div class="cv-photo-inner" id="cvPhotoContainer">
+          <i class="fas fa-user-graduate"></i>
+          <img id="cvProfilePhoto" src="#" alt="Frank Niler">
+        </div>
+      </div>
+      <label class="photo-hint" for="photoInput">
+        <i class="fas fa-camera"></i> Cambiar foto
+      </label>
+      <input type="file" id="photoInput" accept="image/*">
+    </div>
+    <!-- FIN FOTO -->
+
+    <div class="cv-info">
+      <div class="cv-tag">⚡ CURRICULUM VITAE</div>
+      <h1 class="cv-name">Frank Niler<br>Ambrosio Sanchez</h1>
+      <p class="cv-role">Ingeniero de Sistemas · Cloud Architect · DevOps · Ciberseguridad</p>
+      <div class="cv-contacts">
+        <span class="cv-contact"><i class="fas fa-map-marker-alt"></i> Huánuco, Perú</span>
+        <span class="cv-contact"><i class="fas fa-phone"></i> +51 985 773 429</span>
+        <span class="cv-contact"><i class="fas fa-envelope"></i> frank.ambrosio@unheval.edu.pe</span>
+        <span class="cv-contact"><i class="fab fa-linkedin"></i> linkedin.com/in/frankambrosio</span>
+        <span class="cv-contact"><i class="fab fa-github"></i> github.com/frankambrosio</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- BODY -->
+<div class="cv-body">
+  <!-- SIDEBAR -->
+  <aside class="cv-sidebar">
+
+    <!-- PERFIL -->
+    <div class="sb-card">
+      <div class="sb-title"><i class="fas fa-user-circle"></i> Perfil</div>
+      <p style="font-size:0.82rem;color:var(--sub);line-height:1.7;">
+        Ingeniero de Sistemas con <strong style="color:var(--navy)">8+ años</strong> diseñando soluciones cloud y DevOps de alta disponibilidad. Experiencia en finanzas, telecomunicaciones y gobierno. Líder técnico, mentor y open-source contributor.
+      </p>
+    </div>
+
+    <!-- HABILIDADES TÉCNICAS -->
+    <div class="sb-card">
+      <div class="sb-title"><i class="fas fa-code"></i> Habilidades</div>
+      <div class="bar-item">
+        <div class="bar-label"><span>AWS / Cloud</span><span>96%</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:96%"></div></div>
+      </div>
+      <div class="bar-item">
+        <div class="bar-label"><span>Python</span><span>92%</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:92%"></div></div>
+      </div>
+      <div class="bar-item">
+        <div class="bar-label"><span>Kubernetes / Docker</span><span>90%</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:90%"></div></div>
+      </div>
+      <div class="bar-item">
+        <div class="bar-label"><span>Ciberseguridad</span><span>88%</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:88%"></div></div>
+      </div>
+      <div class="bar-item">
+        <div class="bar-label"><span>DevOps / CI-CD</span><span>90%</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:90%"></div></div>
+      </div>
+      <div class="bar-item">
+        <div class="bar-label"><span>Machine Learning</span><span>78%</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:78%"></div></div>
+      </div>
+    </div>
+
+    <!-- TECNOLOGÍAS -->
+    <div class="sb-card">
+      <div class="sb-title"><i class="fas fa-tools"></i> Tecnologías</div>
+      <div class="chip-wrap">
+        <span class="chip">AWS</span><span class="chip">GCP</span><span class="chip">Azure</span>
+        <span class="chip">Terraform</span><span class="chip">Ansible</span><span class="chip">Helm</span>
+        <span class="chip">PostgreSQL</span><span class="chip">MongoDB</span><span class="chip">Redis</span>
+        <span class="chip">Kafka</span><span class="chip">RabbitMQ</span><span class="chip">Elasticsearch</span>
+        <span class="chip">React</span><span class="chip">Vue.js</span><span class="chip">Node.js</span>
+        <span class="chip">Java</span><span class="chip">Go</span><span class="chip">Bash</span>
+        <span class="chip">Jenkins</span><span class="chip">GitLab CI</span><span class="chip">ArgoCD</span>
+        <span class="chip">Grafana</span><span class="chip">Prometheus</span><span class="chip">Datadog</span>
+      </div>
+    </div>
+
+    <!-- IDIOMAS -->
+    <div class="sb-card">
+      <div class="sb-title"><i class="fas fa-language"></i> Idiomas</div>
+      <div class="lang-row"><span>Español</span><span class="lang-badge">Nativo</span></div>
+      <div class="lang-row"><span>Inglés</span><span class="lang-badge">C1 – Avanzado</span></div>
+    </div>
+
+    <!-- DATOS PERSONALES -->
+    <div class="sb-card">
+      <div class="sb-title"><i class="fas fa-id-card"></i> Datos Personales</div>
+      <div style="font-size:0.82rem;color:var(--sub);display:flex;flex-direction:column;gap:7px;">
+        <div><i class="fas fa-birthday-cake" style="color:var(--accent);width:16px;"></i> &nbsp;Lima, Perú</div>
+        <div><i class="fas fa-graduation-cap" style="color:var(--accent);width:16px;"></i> &nbsp;Ing. de Sistemas – UNHEVAL</div>
+        <div><i class="fas fa-briefcase" style="color:var(--accent);width:16px;"></i> &nbsp;8+ años de experiencia</div>
+        <div><i class="fas fa-certificate" style="color:var(--accent);width:16px;"></i> &nbsp;50 certificaciones internacionales</div>
+      </div>
+    </div>
+
+  </aside>
+
+  <!-- MAIN -->
+  <main class="cv-main">
+
+    <!-- RESUMEN -->
+    <div class="cv-section">
+      <div class="cs-head"><div class="cs-icon"><i class="fas fa-user"></i></div><h2>Perfil Profesional</h2></div>
+      <p style="font-size:0.93rem;color:var(--sub);line-height:1.8;">
+        Ingeniero de Sistemas con más de 8 años de experiencia diseñando e implementando soluciones tecnológicas de alto impacto. Especialista en arquitectura de microservicios, plataformas cloud multi-nube (AWS, GCP, Azure), pipelines DevOps y ciberseguridad ofensiva y defensiva. He liderado equipos técnicos en el <strong style="color:var(--navy)">Banco de la Nación</strong>, <strong style="color:var(--navy)">Telefónica del Perú</strong> e <strong style="color:var(--navy)">INDRA Sistemas</strong>, construyendo infraestructuras que atienden millones de usuarios con alta disponibilidad. Comprometido con la innovación, el open source y el desarrollo tecnológico de la región Huánuco.
+      </p>
+    </div>
+
+    <!-- EXPERIENCIA PROFESIONAL -->
+    <div class="cv-section">
+      <div class="cs-head"><div class="cs-icon"><i class="fas fa-briefcase"></i></div><h2>Experiencia Profesional</h2></div>
+      <div class="exp-timeline">
+
+        <div class="exp-item">
+          <div class="exp-date"><div class="exp-date-txt">2022<br>– Actual</div></div>
+          <div class="exp-dot-col">
+            <div class="exp-dot"></div>
+            <div class="exp-connector"></div>
+          </div>
+          <div class="exp-content">
+            <div class="exp-title">Senior Systems Engineer / Tech Lead</div>
+            <div class="exp-company"><i class="fas fa-building"></i> Banco de la Nación del Perú · Lima (Remoto)</div>
+            <div class="exp-desc">Lideré migración a AWS y arquitectura de microservicios para plataforma de pagos digitales (2M transacciones/día). Reduje costos operativos 40%. Mentoricé equipo de 12 ingenieros en buenas prácticas DevOps y Cloud.</div>
+            <div class="exp-tags">
+              <span class="exp-tag">AWS</span><span class="exp-tag">Kubernetes</span><span class="exp-tag">Python</span><span class="exp-tag">PostgreSQL</span><span class="exp-tag">CI/CD</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-date"><div class="exp-date-txt">2020<br>– 2022</div></div>
+          <div class="exp-dot-col">
+            <div class="exp-dot"></div>
+            <div class="exp-connector"></div>
+          </div>
+          <div class="exp-content">
+            <div class="exp-title">Cloud Solutions Architect</div>
+            <div class="exp-company"><i class="fas fa-building"></i> Telefónica del Perú · Lima</div>
+            <div class="exp-desc">Diseñé arquitectura cloud-hybrid para sistemas de facturación con 18M de clientes. Implementé Terraform IaC desde cero. Optimicé bases de datos logrando 60% de mejora en tiempos de respuesta.</div>
+            <div class="exp-tags">
+              <span class="exp-tag">GCP</span><span class="exp-tag">Terraform</span><span class="exp-tag">Oracle DB</span><span class="exp-tag">Kafka</span><span class="exp-tag">Java</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-date"><div class="exp-date-txt">2018<br>– 2020</div></div>
+          <div class="exp-dot-col">
+            <div class="exp-dot"></div>
+            <div class="exp-connector"></div>
+          </div>
+          <div class="exp-content">
+            <div class="exp-title">Cybersecurity Engineer</div>
+            <div class="exp-company"><i class="fas fa-building"></i> INDRA Sistemas S.A. · Lima</div>
+            <div class="exp-desc">Pentesting ofensivo (red team) en sector financiero y gobierno. Respuesta a incidentes CSIRT. Reconocimiento CERT Perú por reporte de vulnerabilidad Zero-Day crítica.</div>
+            <div class="exp-tags">
+              <span class="exp-tag">Pentesting</span><span class="exp-tag">SIEM</span><span class="exp-tag">Metasploit</span><span class="exp-tag">Python</span><span class="exp-tag">OWASP</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-date"><div class="exp-date-txt">2017<br>– 2018</div></div>
+          <div class="exp-dot-col">
+            <div class="exp-dot"></div>
+            <div class="exp-connector"></div>
+          </div>
+          <div class="exp-content">
+            <div class="exp-title">Full Stack Developer</div>
+            <div class="exp-company"><i class="fas fa-building"></i> Startup TechHuánuco · Huánuco</div>
+            <div class="exp-desc">Plataforma SaaS para 300+ MYPES locales. Stack: Node.js + Vue.js + MongoDB. Integración Izipay y Niubiz. Reducción de TTM de 6 meses a 7 semanas.</div>
+            <div class="exp-tags">
+              <span class="exp-tag">Node.js</span><span class="exp-tag">Vue.js</span><span class="exp-tag">MongoDB</span><span class="exp-tag">Scrum</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-date"><div class="exp-date-txt">2016<br>– 2017</div></div>
+          <div class="exp-dot-col">
+            <div class="exp-dot"></div>
+            <div class="exp-connector"></div>
+          </div>
+          <div class="exp-content">
+            <div class="exp-title">Practicante de Infraestructura TI</div>
+            <div class="exp-company"><i class="fas fa-building"></i> Gobierno Regional Huánuco</div>
+            <div class="exp-desc">Soporte Tier 2/3, administración de servidores Linux/Windows, Zabbix para 120 equipos, Active Directory para 400 usuarios y scripting en Bash.</div>
+            <div class="exp-tags">
+              <span class="exp-tag">Linux</span><span class="exp-tag">Windows Server</span><span class="exp-tag">Zabbix</span><span class="exp-tag">Bash</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- FORMACIÓN ACADÉMICA -->
+    <div class="cv-section">
+      <div class="cs-head"><div class="cs-icon"><i class="fas fa-graduation-cap"></i></div><h2>Formación Académica</h2></div>
+      <div class="edu-grid">
+        <div class="edu-card">
+          <div class="edu-degree">🎓 Ing. de Sistemas</div>
+          <div class="edu-school">Universidad Nacional Hermilio Valdizán (UNHEVAL)</div>
+          <div class="edu-year">2016 – 2021 · Huánuco, Perú · Promedio 17.8/20</div>
+        </div>
+        <div class="edu-card">
+          <div class="edu-degree">📜 Bachiller en Ing. de Sistemas</div>
+          <div class="edu-school">UNHEVAL – Huánuco, Perú</div>
+          <div class="edu-year">2021 · Promedio 17.8/20</div>
+        </div>
+        <div class="edu-card">
+          <div class="edu-degree">🏫 Educación Secundaria</div>
+          <div class="edu-school">Gran Unidad Escolar Leoncio Prado</div>
+          <div class="edu-year">2015 · Huánuco, Perú · Mejor Promedio</div>
+        </div>
+        <div class="edu-card">
+          <div class="edu-degree">🥇 Olimpiada de Matemáticas</div>
+          <div class="edu-school">UGEL Huánuco – 1er Puesto Regional</div>
+          <div class="edu-year">2014 · Huánuco, Perú</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PUBLICACIONES -->
+    <div class="cv-section">
+      <div class="cs-head"><div class="cs-icon"><i class="fas fa-book-open"></i></div><h2>Publicaciones Científicas</h2></div>
+      <div class="pub-item">
+        <div class="pub-icon"><i class="fas fa-file-alt"></i></div>
+        <div>
+          <div class="pub-title">Arquitectura de microservicios resilientes en entornos cloud-native: un enfoque para banca peruana</div>
+          <div class="pub-journal">Journal of Cloud Computing & Distributed Systems</div>
+          <div class="pub-year">2024 · DOI: 10.xxxx/jccds.2024.001</div>
+        </div>
+      </div>
+      <div class="pub-item">
+        <div class="pub-icon"><i class="fas fa-file-alt"></i></div>
+        <div>
+          <div class="pub-title">Detección de intrusiones en tiempo real con ML y SIEM: caso Gobierno Regional Huánuco</div>
+          <div class="pub-journal">IEEE Latin America Transactions</div>
+          <div class="pub-year">2023 · DOI: 10.xxxx/latam.2023.018</div>
+        </div>
+      </div>
+      <div class="pub-item">
+        <div class="pub-icon"><i class="fas fa-file-alt"></i></div>
+        <div>
+          <div class="pub-title">DevSecOps en organizaciones de alto riesgo: pipeline de seguridad continua</div>
+          <div class="pub-journal">Revista Peruana de Ciencias de la Computación</div>
+          <div class="pub-year">2023</div>
+        </div>
+      </div>
+      <div class="pub-item">
+        <div class="pub-icon"><i class="fas fa-file-alt"></i></div>
+        <div>
+          <div class="pub-title">Optimización de costos cloud mediante FinOps: métricas y estrategias para empresas latinoamericanas</div>
+          <div class="pub-journal">ACM SIGOPS Operating Systems Review</div>
+          <div class="pub-year">2022</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CERTIFICACIONES — resumen + botón a página dedicada -->
+    <div class="cv-section">
+      <div class="cs-head"><div class="cs-icon"><i class="fas fa-certificate"></i></div><h2>Certificaciones Profesionales</h2></div>
+      <div class="cert-cta">
+        <h3>🏆 50 Certificaciones Internacionales</h3>
+        <p>AWS · Google Cloud · Microsoft Azure · Cisco · Oracle · IBM · Linux Foundation · EC-Council · Python Institute · Meta · y más</p>
+        <div class="cert-preview-grid">
+          <div class="cert-prev"><span>☁️</span>AWS Professional</div>
+          <div class="cert-prev"><span>🌐</span>GCP Architect</div>
+          <div class="cert-prev"><span>🏗️</span>Azure Expert</div>
+          <div class="cert-prev"><span>🌍</span>Cisco CCNP</div>
+          <div class="cert-prev"><span>💀</span>CEH v12</div>
+          <div class="cert-prev"><span>🎯</span>OSCP</div>
+          <div class="cert-prev"><span>🐳</span>CKA / CKAD</div>
+          <div class="cert-prev"><span>🧠</span>IBM AI</div>
+          <div class="cert-prev"><span>🐍</span>Python PCPP</div>
+          <div class="cert-prev"><span>🗄️</span>Oracle DBA</div>
+          <div class="cert-prev"><span>♻️</span>ScrumMaster</div>
+          <div class="cert-prev"><span>🏆</span>Hackathon BCP</div>
+        </div>
+        <a href="certificados.html" class="btn-certs"><i class="fas fa-external-link-alt"></i> Ver todos los certificados</a>
+      </div>
+    </div>
+
+  </main>
+</div><!-- /cv-body -->
+
+<footer style="background:#0a1628;border-top:1px solid rgba(212,168,67,0.15);padding:22px 40px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;font-size:0.8rem;color:var(--muted);">
+  <div>© 2026 <strong style="color:var(--accent)">Frank Niler Ambrosio Sanchez</strong> · Ing. Sistemas UNHEVAL</div>
+  <div><a href="index.html" style="color:var(--accent);text-decoration:none;font-weight:600;"><i class="fas fa-arrow-left"></i> Volver al inicio</a></div>
+</footer>
+
+  <!-- Scripts -->
+  <script src="js/cv.js"></script>
+</body>
+</html>
