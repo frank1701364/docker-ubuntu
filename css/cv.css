@@ -1,0 +1,469 @@
+/* ============================================
+   CV.CSS — Estilos exclusivos de cv.html
+   Frank Niler Ambrosio Sanchez | Portfolio
+   ============================================ */
+
+body {
+  background: var(--off);
+  color: var(--text);
+}
+
+/* ── HERO DEL CV ── */
+.cv-hero {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy2) 60%, var(--blue) 100%);
+  padding: 50px 40px 40px;
+  position: relative;
+  overflow: hidden;
+}
+
+.cv-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: repeating-linear-gradient(
+    45deg,
+    rgba(255,255,255,0.02) 0px,
+    rgba(255,255,255,0.02) 1px,
+    transparent 1px,
+    transparent 35px
+  );
+}
+
+.cv-hero-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  flex-wrap: wrap;
+}
+
+/* ── FOTO EN CV ── */
+.cv-photo-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.cv-photo {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent), var(--teal));
+  padding: 3px;
+  box-shadow: 0 0 0 6px rgba(212,168,67,0.18), 0 8px 30px rgba(0,0,0,0.4);
+  cursor: pointer;
+  transition: transform 0.3s;
+  position: relative;
+}
+
+.cv-photo:hover { transform: scale(1.04); }
+
+.cv-photo-inner {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--blue), var(--navy));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.cv-photo-inner i   { font-size: 4rem; color: rgba(255,255,255,0.55); }
+.cv-photo-inner img { width:100%; height:100%; object-fit:cover; display:none; border-radius:50%; }
+
+.cv-photo-inner.has-photo i   { display: none; }
+.cv-photo-inner.has-photo img { display: block; }
+
+.photo-hint {
+  color: rgba(255,255,255,0.45);
+  font-size: 0.72rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.photo-hint:hover { color: var(--accent); }
+
+#photoInput { display: none; }
+
+/* ── INFO DEL CV ── */
+.cv-info {
+  flex: 1;
+  color: white;
+  min-width: 260px;
+}
+
+.cv-tag {
+  display: inline-block;
+  background: rgba(212,168,67,0.15);
+  border: 1px solid rgba(212,168,67,0.4);
+  color: var(--accent);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 3px 14px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+
+.cv-name {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 6px;
+}
+
+.cv-role {
+  font-size: 1rem;
+  color: rgba(255,255,255,0.65);
+  margin-bottom: 16px;
+}
+
+.cv-contacts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.cv-contact {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 7px;
+  padding: 6px 13px;
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.8);
+}
+
+.cv-contact i { color: var(--accent); font-size: 0.85rem; }
+
+/* ── LAYOUT PRINCIPAL ── */
+.cv-body {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 35px 40px;
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 28px;
+}
+
+/* ── SIDEBAR ── */
+.cv-sidebar { display: flex; flex-direction: column; gap: 24px; }
+
+.sb-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 12px rgba(10,22,40,0.07);
+}
+
+.sb-title {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.sb-title::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: rgba(212,168,67,0.3);
+}
+
+/* Barras de habilidades */
+.bar-item { margin-bottom: 11px; }
+
+.bar-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: var(--sub);
+  margin-bottom: 4px;
+}
+
+.bar-track {
+  background: var(--off);
+  border-radius: 6px;
+  height: 5px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 6px;
+  background: linear-gradient(90deg, var(--teal), var(--accent));
+}
+
+/* Chips de tecnologías */
+.chip-wrap { display: flex; flex-wrap: wrap; gap: 5px; }
+
+.chip {
+  background: var(--off);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 3px 10px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--sub);
+  transition: all 0.2s;
+  cursor: default;
+}
+
+.chip:hover {
+  background: var(--accent);
+  color: var(--navy);
+  border-color: var(--accent);
+}
+
+/* Idiomas */
+.lang-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+  border-bottom: 1px dashed var(--border);
+  font-size: 0.85rem;
+  color: var(--text);
+}
+
+.lang-row:last-child { border: none; }
+
+.lang-badge {
+  background: rgba(212,168,67,0.12);
+  border: 1px solid rgba(212,168,67,0.3);
+  color: var(--accent);
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 8px;
+}
+
+/* ── CONTENIDO PRINCIPAL ── */
+.cv-main { display: flex; flex-direction: column; gap: 28px; }
+
+.cv-section {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 12px rgba(10,22,40,0.07);
+}
+
+.cs-head {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--border);
+}
+
+.cs-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  background: linear-gradient(135deg, var(--navy), var(--blue));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cs-icon i   { color: var(--accent); font-size: 1rem; }
+.cs-head h2  { font-family: 'Playfair Display', serif; font-size: 1.2rem; font-weight: 700; color: var(--navy); }
+
+/* ── TIMELINE DE EXPERIENCIA ── */
+.exp-timeline { display: flex; flex-direction: column; gap: 0; }
+
+.exp-item {
+  display: grid;
+  grid-template-columns: 110px 20px 1fr;
+  gap: 0 12px;
+  position: relative;
+}
+
+.exp-date {
+  padding-top: 16px;
+  text-align: right;
+  padding-right: 4px;
+}
+
+.exp-date-txt {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.67rem;
+  font-weight: 600;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.exp-dot-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 20px;
+}
+
+.exp-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 3px solid white;
+  box-shadow: 0 0 0 2px var(--blue);
+  flex-shrink: 0;
+  z-index: 1;
+  position: relative;
+}
+
+.exp-connector {
+  flex: 1;
+  width: 2px;
+  background: linear-gradient(180deg, var(--blue) 0%, rgba(30,58,95,0.15) 100%);
+}
+
+.exp-item:last-child .exp-connector { display: none; }
+
+.exp-content { padding: 12px 0 24px 0; }
+
+.exp-title   { font-size: 1rem; font-weight: 700; color: var(--navy); margin-bottom: 3px; }
+.exp-company { font-size: 0.84rem; font-weight: 600; color: var(--teal); margin-bottom: 6px; display: flex; align-items: center; gap: 5px; }
+.exp-desc    { font-size: 0.84rem; color: var(--sub); line-height: 1.7; }
+
+.exp-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 9px; }
+
+.exp-tag {
+  background: var(--off);
+  border: 1px solid var(--border);
+  color: var(--blue);
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 8px;
+}
+
+/* ── FORMACIÓN ACADÉMICA ── */
+.edu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+
+.edu-card {
+  background: var(--off);
+  border-radius: 10px;
+  padding: 16px;
+  border-left: 4px solid var(--accent);
+}
+
+.edu-degree { font-size: 0.95rem; font-weight: 700; color: var(--navy); margin-bottom: 3px; }
+.edu-school { font-size: 0.82rem; font-weight: 600; color: var(--blue); margin-bottom: 3px; }
+.edu-year   { font-size: 0.72rem; font-family: 'JetBrains Mono', monospace; color: var(--muted); }
+
+/* ── CERTIFICACIONES (resumen en CV) ── */
+.cert-cta {
+  background: linear-gradient(135deg, var(--navy), var(--blue));
+  border-radius: 14px;
+  padding: 30px;
+  text-align: center;
+  color: white;
+  border: 1px solid rgba(212,168,67,0.2);
+}
+
+.cert-cta h3 { font-family: 'Playfair Display', serif; font-size: 1.3rem; margin-bottom: 8px; }
+.cert-cta p  { color: rgba(255,255,255,0.65); font-size: 0.92rem; margin-bottom: 20px; }
+
+.cert-preview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.cert-prev {
+  background: rgba(255,255,255,0.07);
+  border-radius: 9px;
+  padding: 12px 10px;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.1);
+  font-size: 0.78rem;
+  color: rgba(255,255,255,0.8);
+  font-weight: 600;
+}
+
+.cert-prev span { display: block; font-size: 1.6rem; margin-bottom: 5px; }
+
+.btn-certs {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(135deg, var(--accent), #c8940a);
+  color: var(--navy);
+  padding: 13px 32px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: all 0.25s;
+  box-shadow: 0 4px 18px rgba(212,168,67,0.35);
+}
+
+.btn-certs:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px rgba(212,168,67,0.5);
+}
+
+/* ── PUBLICACIONES ── */
+.pub-item {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.pub-item:last-child { border: none; padding-bottom: 0; }
+
+.pub-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, var(--navy), var(--blue));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.pub-icon i   { color: var(--accent); font-size: 0.9rem; }
+.pub-title    { font-size: 0.9rem; font-weight: 700; color: var(--navy); margin-bottom: 2px; }
+.pub-journal  { font-size: 0.78rem; color: var(--teal); font-weight: 600; }
+.pub-year     { font-size: 0.72rem; color: var(--muted); font-family: 'JetBrains Mono', monospace; margin-top: 2px; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 780px) {
+  .cv-body          { grid-template-columns: 1fr; padding: 20px; }
+  .edu-grid         { grid-template-columns: 1fr; }
+  .cv-hero          { padding: 35px 20px 30px; }
+  .cv-hero-inner    { flex-direction: column; text-align: center; }
+  .cv-contacts      { justify-content: center; }
+  .exp-date         { text-align: left; font-size: 0.62rem; }
+}
+
+@media (max-width: 480px) {
+  .exp-item             { grid-template-columns: 80px 20px 1fr; }
+  .cert-preview-grid    { grid-template-columns: 1fr 1fr; }
+}
