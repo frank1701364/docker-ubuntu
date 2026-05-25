@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frank Niler Ambrosio Sanchez | Portfolio</title>
+
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Sans+3:wght@300;400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Iconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Estilos propios -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="nav-brand">F. Ambrosio</div>
+  <div class="nav-links" id="navLinks">
+    <a href="index.html" class="active"><i class="fas fa-home"></i> Inicio</a>
+    <a href="cv.html"><i class="fas fa-file-alt"></i> CV</a>
+    <a href="certificados.html"><i class="fas fa-certificate"></i> Certificados</a>
+    <a href="#sobre-mi"><i class="fas fa-user"></i> Sobre mí</a>
+    <a href="#habilidades"><i class="fas fa-code"></i> Habilidades</a>
+    <a href="#contacto"><i class="fas fa-envelope"></i> Contacto</a>
+  </div>
+  <button class="hamburger" id="menuBtn"><i class="fas fa-bars"></i></button>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-grid-bg"></div>
+  <div class="hero-content">
+
+    <!-- FOTO ANTES DEL NOMBRE -->
+    <div class="hero-photo-wrap">
+      <div class="hero-photo" id="heroPhotoBtn">
+        <div class="hero-photo-inner" id="heroPhotoContainer">
+          <i class="fas fa-user"></i>
+          <img id="heroProfilePhoto" src="#" alt="Frank Niler Ambrosio Sanchez">
+        </div>
+        <span class="hero-photo-tooltip"><i class="fas fa-camera"></i> Subir foto</span>
+      </div>
+    </div>
+    <input type="file" id="heroPhotoInput" accept="image/*">
+    <!-- FIN FOTO -->
+
+    <div class="hero-badge"><i class="fas fa-bolt"></i> Senior Systems Engineer · Huánuco, Perú</div>
+    <h1 class="hero-name">Frank Niler<br><span>Ambrosio Sanchez</span></h1>
+    <p class="hero-role">Ingeniero de Sistemas · <strong>Cloud Architect</strong> · DevOps · Ciberseguridad</p>
+
+    <div class="hero-stats">
+      <div class="stat-box"><div class="stat-num">8+</div><div class="stat-label">Años Exp.</div></div>
+      <div class="stat-box"><div class="stat-num">50</div><div class="stat-label">Certificados</div></div>
+      <div class="stat-box"><div class="stat-num">47</div><div class="stat-label">Proyectos</div></div>
+      <div class="stat-box"><div class="stat-num">6</div><div class="stat-label">Publicaciones</div></div>
+    </div>
+
+    <div class="hero-btns">
+      <a href="cv.html" class="btn-primary"><i class="fas fa-file-alt"></i> Ver mi CV completo</a>
+      <a href="certificados.html" class="btn-secondary"><i class="fas fa-certificate"></i> Mis Certificados</a>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE MÍ -->
+<div style="background:linear-gradient(180deg,var(--navy) 0%,#0d1b30 100%);">
+<div class="section" id="sobre-mi">
+  <div class="section-tag"><i class="fas fa-user"></i> Sobre mí</div>
+  <h2 class="section-title">Hola, soy <span>Frank</span></h2>
+  <p style="font-size:1.05rem;color:rgba(255,255,255,0.72);max-width:680px;line-height:1.8;">
+    Soy Ingeniero de Sistemas egresado de la <strong style="color:var(--accent)">Universidad Nacional Hermilio Valdizán (UNHEVAL)</strong> con más de 8 años diseñando soluciones tecnológicas de alto impacto para empresas líderes en Perú y Latinoamérica. Especialista en arquitectura de microservicios, cloud computing (AWS, GCP, Azure), DevOps y ciberseguridad.
+  </p>
+  <p style="font-size:1.05rem;color:rgba(255,255,255,0.72);max-width:680px;line-height:1.8;margin-top:15px;">
+    He trabajado con el <strong style="color:var(--teal)">Banco de la Nación</strong>, <strong style="color:var(--teal)">Telefónica del Perú</strong> e <strong style="color:var(--teal)">INDRA Sistemas</strong>, liderando equipos técnicos y construyendo infraestructuras que atienden millones de usuarios. Cuento con <strong style="color:var(--accent)">50 certificaciones</strong> de AWS, Google, Cisco, Microsoft, Oracle, IBM y más.
+  </p>
+  <a href="cv.html" style="display:inline-flex;align-items:center;gap:8px;margin-top:25px;color:var(--accent);font-weight:700;text-decoration:none;font-size:1rem;">
+    Ver CV completo <i class="fas fa-arrow-right"></i>
+  </a>
+</div>
+</div>
+
+<!-- HABILIDADES -->
+<div style="background:#0d1b30;">
+<div class="section" id="habilidades">
+  <div class="section-tag"><i class="fas fa-code"></i> Stack Tecnológico</div>
+  <h2 class="section-title">Mis <span>Habilidades</span></h2>
+  <div class="skills-grid">
+    <div class="skill-chip"><i class="fab fa-python"></i>Python</div>
+    <div class="skill-chip"><i class="fab fa-node-js"></i>Node.js</div>
+    <div class="skill-chip"><i class="fab fa-java"></i>Java</div>
+    <div class="skill-chip"><i class="fab fa-react"></i>React</div>
+    <div class="skill-chip"><i class="fab fa-vuejs"></i>Vue.js</div>
+    <div class="skill-chip"><i class="fab fa-docker"></i>Docker</div>
+    <div class="skill-chip"><i class="fas fa-dharmachakra"></i>Kubernetes</div>
+    <div class="skill-chip"><i class="fab fa-aws"></i>AWS</div>
+    <div class="skill-chip"><i class="fab fa-google"></i>GCP</div>
+    <div class="skill-chip"><i class="fab fa-microsoft"></i>Azure</div>
+    <div class="skill-chip"><i class="fab fa-linux"></i>Linux</div>
+    <div class="skill-chip"><i class="fas fa-shield-alt"></i>Ciberseguridad</div>
+    <div class="skill-chip"><i class="fas fa-database"></i>PostgreSQL</div>
+    <div class="skill-chip"><i class="fas fa-leaf"></i>MongoDB</div>
+    <div class="skill-chip"><i class="fas fa-stream"></i>Kafka</div>
+    <div class="skill-chip"><i class="fas fa-code-branch"></i>Git / CI-CD</div>
+    <div class="skill-chip"><i class="fas fa-robot"></i>Machine Learning</div>
+    <div class="skill-chip"><i class="fas fa-network-wired"></i>Redes CCNP</div>
+  </div>
+</div>
+</div>
+
+<!-- CONTACTO -->
+<div class="contact-section" id="contacto">
+  <div class="section-tag"><i class="fas fa-envelope"></i> Contacto</div>
+  <h2 class="section-title" style="color:white;">¿Hablamos? Encuéntrame en <span style="color:var(--accent)">redes</span></h2>
+  <p style="color:var(--muted);margin-bottom:10px;">frank.ambrosio@unheval.edu.pe &nbsp;·&nbsp; +51 985 773 429 &nbsp;·&nbsp; Huánuco, Perú</p>
+  <div class="social-row">
+    <a href="https://linkedin.com/in/frankambrosio" class="social-btn sl" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+    <a href="https://github.com/frankambrosio" class="social-btn sg" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+    <a href="https://twitter.com/frankambrosio" class="social-btn st" target="_blank"><i class="fab fa-x-twitter"></i> Twitter/X</a>
+    <a href="https://youtube.com/@frankambrosio" class="social-btn sy" target="_blank"><i class="fab fa-youtube"></i> YouTube</a>
+    <a href="https://instagram.com/frankambrosio" class="social-btn si" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+    <a href="https://facebook.com/frankambrosio" class="social-btn sf" target="_blank"><i class="fab fa-facebook"></i> Facebook</a>
+    <a href="https://wa.me/51985773429" class="social-btn sw" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+    <a href="mailto:frank.ambrosio@unheval.edu.pe" class="social-btn se"><i class="fas fa-envelope"></i> Email</a>
+  </div>
+</div>
+
+<footer>
+  <div>© 2026 <strong>Frank Niler Ambrosio Sanchez</strong> · Ing. de Sistemas UNHEVAL</div>
+  <div>Diseñado con <strong>❤</strong> desde Huánuco, Perú</div>
+</footer>
+
+  <!-- Scripts -->
+  <script src="js/index.js"></script>
+</body>
+</html>
