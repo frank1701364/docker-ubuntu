@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certificaciones Profesionales | Frank Niler Ambrosio Sanchez</title>
+
+  <!-- Fuentes -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Sans+3:wght@300;400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Iconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Estilos propios -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/certificados.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-brand">F. Ambrosio</div>
+  <div class="nav-links">
+    <a href="index.html"><i class="fas fa-home"></i> Inicio</a>
+    <a href="cv.html"><i class="fas fa-file-alt"></i> CV</a>
+    <a href="certificados.html" class="active"><i class="fas fa-certificate"></i> Certificados</a>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <div class="page-tag"><i class="fas fa-certificate"></i> Certificaciones Internacionales</div>
+    <h1 class="page-title">Mis <span>50 Certificados</span><br>Profesionales</h1>
+    <p class="page-sub">Frank Niler Ambrosio Sanchez · Ing. de Sistemas UNHEVAL · Huánuco, Perú</p>
+    <div class="stats-row">
+      <div class="stat-pill"><strong>50</strong><span>Certificados</span></div>
+      <div class="stat-pill"><strong>12</strong><span>Categorías</span></div>
+      <div class="stat-pill"><strong>15+</strong><span>Entidades</span></div>
+      <div class="stat-pill"><strong>2019–2024</strong><span>Período</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- FILTROS -->
+<div class="filter-bar" id="filterBar">
+  <button class="filter-btn active" onclick="filterCerts('all',this)">Todos</button>
+  <button class="filter-btn" onclick="filterCerts('aws',this)">☁️ AWS</button>
+  <button class="filter-btn" onclick="filterCerts('gcp',this)">🌐 GCP</button>
+  <button class="filter-btn" onclick="filterCerts('azure',this)">🏗️ Azure</button>
+  <button class="filter-btn" onclick="filterCerts('cisco',this)">🌍 Cisco</button>
+  <button class="filter-btn" onclick="filterCerts('security',this)">🔐 Seguridad</button>
+  <button class="filter-btn" onclick="filterCerts('devops',this)">🐳 DevOps</button>
+  <button class="filter-btn" onclick="filterCerts('data',this)">🧠 IA & Data</button>
+  <button class="filter-btn" onclick="filterCerts('prog',this)">💻 Programación</button>
+  <button class="filter-btn" onclick="filterCerts('agile',this)">♻️ Ágiles</button>
+  <button class="filter-btn" onclick="filterCerts('edu',this)">🎓 Académico</button>
+  <div class="filter-count" id="filterCount">50 certificados</div>
+</div>
+
+<!-- CUERPO PRINCIPAL -->
+<div class="certs-body">
+
+  <!-- ── AWS ── -->
+  <div class="cert-category" data-cat="aws">
+    <div class="cat-header">
+      <div class="cat-icon"><i class="fab fa-aws"></i></div>
+      <div class="cat-title-txt">Amazon Web Services (AWS)</div>
+      <div class="cat-count">5 certificados</div>
+    </div>
+    <div class="cert-grid">
+      <a href="certificados/01-aws-solutions-architect.html" class="cert-card" style="border-color:#ff9900;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">☁️</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">AWS Solutions Architect Professional</div>
+            <div class="cert-card-issuer">Amazon Web Services</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> AWS-SAP-2023-FNA</div>
+          <span class="cert-status valid"><i class="fas fa-check-circle"></i> Válido</span>
+          <span class="cert-year-badge">2023</span>
+        </div>
+      </a>
+      <a href="certificados/02-aws-developer.html" class="cert-card" style="border-color:#ff9900;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">⚡</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">AWS Developer Associate</div>
+            <div class="cert-card-issuer">Amazon Web Services</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> AWS-DVA-2022-FNA</div>
+          <span class="cert-status valid"><i class="fas fa-check-circle"></i> Válido</span>
+          <span class="cert-year-badge">2022</span>
+        </div>
+      </a>
+      <a href="certificados/03-aws-security.html" class="cert-card" style="border-color:#ff9900;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🔐</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">AWS Security Specialty</div>
+            <div class="cert-card-issuer">Amazon Web Services</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> AWS-SCS-2023-FNA</div>
+          <span class="cert-status valid"><i class="fas fa-check-circle"></i> Válido</span>
+          <span class="cert-year-badge">2023</span>
+        </div>
+      </a>
+      <a href="certificados/04-aws-devops.html" class="cert-card" style="border-color:#ff9900;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🔁</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">AWS DevOps Engineer Professional</div>
+            <div class="cert-card-issuer">Amazon Web Services</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> AWS-DOP-2022-FNA</div>
+          <span class="cert-status valid"><i class="fas fa-check-circle"></i> Válido</span>
+          <span class="cert-year-badge">2022</span>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <!-- ── GCP ── -->
+  <div class="cert-category" data-cat="gcp">
+    <div class="cat-header">
+      <div class="cat-icon"><i class="fab fa-google"></i></div>
+      <div class="cat-title-txt">Google Cloud Platform (GCP)</div>
+      <div class="cat-count">3 certificados</div>
+    </div>
+    <div class="cert-grid">
+      <a href="certificados/05-gcp-cloud-architect.html" class="cert-card" style="border-color:#4285f4;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🌐</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">GCP Professional Cloud Architect</div>
+            <div class="cert-card-issuer">Google Cloud</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> GCP-PCA-2022-FNA</div>
+          <span class="cert-status valid"><i class="fas fa-check-circle"></i> Válido</span>
+          <span class="cert-year-badge">2022</span>
+        </div>
+      </a>
+      <a href="certificados/06-gcp-ml-engineer.html" class="cert-card" style="border-color:#4285f4;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🤖</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">GCP Professional ML Engineer</div>
+            <div class="cert-card-issuer">Google Cloud</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> GCP-MLE-2023-FNA</div>
+          <span class="cert-status valid"><i class="fas fa-check-circle"></i> Válido</span>
+          <span class="cert-year-badge">2023</span>
+        </div>
+      </a>
+      <a href="certificados/07-gcp-data-engineer.html" class="cert-card" style="border-color:#4285f4;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">📊</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">GCP Professional Data Engineer</div>
+            <div class="cert-card-issuer">Google Cloud</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> GCP-PDE-2023-FNA</div>
+          <span class="cert-status valid"><i class="fas fa-check-circle"></i> Válido</span>
+          <span class="cert-year-badge">2023</span>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <!-- ── AZURE ── -->
+  <div class="cert-category" data-cat="azure">
+    <div class="cat-header">
+      <div class="cat-icon"><i class="fab fa-microsoft"></i></div>
+      <div class="cat-title-txt">Microsoft Azure</div>
+      <div class="cat-count">3 certificados</div>
+    </div>
+    <div class="cert-grid">
+      <a href="certificados/08-azure-devops.html" class="cert-card" style="border-color:#00a1f1;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🔁</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">Azure DevOps Engineer Expert</div>
+            <div class="cert-card-issuer">Microsoft</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> MS-AZ400-2022</div>
+          <span class="cert-status valid"><i class="fas fa-check-circle"></i> Válido</span>
+          <span class="cert-year-badge">2022</span>
+        </div>
+      </a>
+      <a href="certificados/09-azure-security.html" class="cert-card" style="border-color:#00a1f1;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🛡️</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">Azure Security Engineer Associate</div>
+            <div class="cert-card-issuer">Microsoft</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> MS-AZ500-2023</div>
+          <span class="cert-status valid"><i class="fas fa-check-circle"></i> Válido</span>
+          <span class="cert-year-badge">2023</span>
+        </div>
+      </a>
+      <a href="certificados/10-azure-solutions-architect.html" class="cert-card" style="border-color:#00a1f1;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🏗️</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">Azure Solutions Architect Expert</div>
+            <div class="cert-card-issuer">Microsoft</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> MS-AZ305-2023</div>
+          <span class="cert-status valid"><i class="fas fa-check-circle"></i> Válido</span>
+          <span class="cert-year-badge">2023</span>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <!-- ── CISCO ── -->
+  <div class="cert-category" data-cat="cisco">
+    <div class="cat-header">
+      <div class="cat-icon"><i class="fas fa-network-wired"></i></div>
+      <div class="cat-title-txt">Cisco Networking</div>
+      <div class="cat-count">3 certificados</div>
+    </div>
+    <div class="cert-grid">
+      <a href="certificados/11-cisco-ccnp.html" class="cert-card" style="border-color:#1ba0d7;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🌍</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">Cisco CCNP Enterprise</div>
+            <div class="cert-card-issuer">Cisco Systems</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> CSCO-CCNP-2022</div>
+          <span class="cert-status valid"><i class="fas fa-check-circle"></i> Válido</span>
+          <span class="cert-year-badge">2022</span>
+        </div>
+      </a>
+      <a href="certificados/12-cisco-cyberops.html" class="cert-card" style="border-color:#1ba0d7;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🛡️</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">Cisco CyberOps Professional</div>
+            <div class="cert-card-issuer">Cisco Systems</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> CSCO-COP-2023</div>
+          <span class="cert-status valid"><i class="fas fa-check-circle"></i> Válido</span>
+          <span class="cert-year-badge">2023</span>
+        </div>
+      </a>
+      <a href="certificados/13-cisco-ccna.html" class="cert-card" style="border-color:#1ba0d7;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">📡</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">Cisco CCNA Switching & Routing</div>
+            <div class="cert-card-issuer">Cisco Systems</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> CSCO-CCNA-2020</div>
+          <span class="cert-status permanent"><i class="fas fa-infinity"></i> Permanente</span>
+          <span class="cert-year-badge">2020</span>
+        </div>
+      </a>
+      <a href="certificados/49-cisco-iot.html" class="cert-card" style="border-color:#1ba0d7;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">📶</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">Cisco Introduction to IoT</div>
+            <div class="cert-card-issuer">Cisco Networking Academy</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> CSCO-IOT-2021</div>
+          <span class="cert-status permanent"><i class="fas fa-infinity"></i> Permanente</span>
+          <span class="cert-year-badge">2021</span>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <!-- ── CIBERSEGURIDAD ── -->
+  <div class="cert-category" data-cat="security">
+    <div class="cat-header">
+      <div class="cat-icon"><i class="fas fa-shield-alt"></i></div>
+      <div class="cat-title-txt">Ciberseguridad</div>
+      <div class="cat-count">3 certificados</div>
+    </div>
+    <div class="cert-grid">
+      <a href="certificados/14-ceh.html" class="cert-card" style="border-color:#e74c3c;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">💀</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">Certified Ethical Hacker v12 (CEH)</div>
+            <div class="cert-card-issuer">EC-Council</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> CEH-2022-FNA</div>
+          <span class="cert-status valid"><i class="fas fa-check-circle"></i> Válido</span>
+          <span class="cert-year-badge">2022</span>
+        </div>
+      </a>
+      <a href="certificados/15-oscp.html" class="cert-card" style="border-color:#e74c3c;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🎯</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">OSCP – Offensive Security Certified</div>
+            <div class="cert-card-issuer">Offensive Security</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> OSCP-2023-FNA</div>
+          <span class="cert-status permanent"><i class="fas fa-infinity"></i> Permanente</span>
+          <span class="cert-year-badge">2023</span>
+        </div>
+      </a>
+      <a href="certificados/16-comptia-security.html" class="cert-card" style="border-color:#e74c3c;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🔑</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">CompTIA Security+ SY0-701</div>
+            <div class="cert-card-issuer">CompTIA</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> COMP-SEC-2023</div>
+          <span class="cert-status valid"><i class="fas fa-check-circle"></i> Válido</span>
+          <span class="cert-year-badge">2023</span>
+        </div>
+      </a>
+      <a href="certificados/26-ibm-cybersecurity.html" class="cert-card" style="border-color:#054ada;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🛡️</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">IBM Cybersecurity Analyst</div>
+            <div class="cert-card-issuer">IBM (Coursera)</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> IBM-CYB-2021</div>
+          <span class="cert-status permanent"><i class="fas fa-infinity"></i> Permanente</span>
+          <span class="cert-year-badge">2021</span>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <!-- ── DEVOPS / KUBERNETES ── -->
+  <div class="cert-category" data-cat="devops">
+    <div class="cat-header">
+      <div class="cat-icon"><i class="fab fa-docker"></i></div>
+      <div class="cat-title-txt">DevOps & Kubernetes</div>
+      <div class="cat-count">4 certificados</div>
+    </div>
+    <div class="cert-grid">
+      <a href="certificados/17-cka.html" class="cert-card" style="border-color:#326ce5;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🐳</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">Certified Kubernetes Administrator (CKA)</div>
+            <div class="cert-card-issuer">CNCF – Linux Foundation</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> CKA-2022-FNA</div>
+          <span class="cert-status valid"><i class="fas fa-check-circle"></i> Válido</span>
+          <span class="cert-year-badge">2022</span>
+        </div>
+      </a>
+      <a href="certificados/18-ckad.html" class="cert-card" style="border-color:#326ce5;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🚀</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">Certified Kubernetes App Developer (CKAD)</div>
+            <div class="cert-card-issuer">CNCF – Linux Foundation</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> CKAD-2023-FNA</div>
+          <span class="cert-status valid"><i class="fas fa-check-circle"></i> Válido</span>
+          <span class="cert-year-badge">2023</span>
+        </div>
+      </a>
+      <a href="certificados/19-terraform.html" class="cert-card" style="border-color:#7b42bc;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🔗</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">HashiCorp Terraform Associate</div>
+            <div class="cert-card-issuer">HashiCorp</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> HCP-TA-2023</div>
+          <span class="cert-status valid"><i class="fas fa-check-circle"></i> Válido</span>
+          <span class="cert-year-badge">2023</span>
+        </div>
+      </a>
+      <a href="certificados/20-linux-lfce.html" class="cert-card" style="border-color:#1abc9c;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🐧</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">Linux Foundation Certified Engineer (LFCE)</div>
+            <div class="cert-card-issuer">The Linux Foundation</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> LFCE-2021-FNA</div>
+          <span class="cert-status permanent"><i class="fas fa-infinity"></i> Permanente</span>
+          <span class="cert-year-badge">2021</span>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <!-- ── IA & DATA ── -->
+  <div class="cert-category" data-cat="data">
+    <div class="cat-header">
+      <div class="cat-icon"><i class="fas fa-brain"></i></div>
+      <div class="cat-title-txt">IA, Data Science & Bases de Datos</div>
+      <div class="cat-count">8 certificados</div>
+    </div>
+    <div class="cert-grid">
+      <a href="certificados/21-oracle-dba.html" class="cert-card" style="border-color:#f80000;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🗄️</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">Oracle DBA Certified Professional</div>
+            <div class="cert-card-issuer">Oracle Corporation</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> OCP-DBA-2022</div>
+          <span class="cert-status permanent"><i class="fas fa-infinity"></i> Permanente</span>
+          <span class="cert-year-badge">2022</span>
+        </div>
+      </a>
+      <a href="certificados/22-oracle-cloud.html" class="cert-card" style="border-color:#f80000;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">☁️</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">Oracle Cloud Infrastructure Architect</div>
+            <div class="cert-card-issuer">Oracle Corporation</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> OCI-IA-2023</div>
+          <span class="cert-status valid"><i class="fas fa-check-circle"></i> Válido</span>
+          <span class="cert-year-badge">2023</span>
+        </div>
+      </a>
+      <a href="certificados/23-mongodb.html" class="cert-card" style="border-color:#47a248;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🍃</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">MongoDB Certified Developer Associate</div>
+            <div class="cert-card-issuer">MongoDB University</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> MDB-DEV-2022</div>
+          <span class="cert-status permanent"><i class="fas fa-infinity"></i> Permanente</span>
+          <span class="cert-year-badge">2022</span>
+        </div>
+      </a>
+      <a href="certificados/24-ibm-ai.html" class="cert-card" style="border-color:#054ada;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🧠</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">IBM AI Engineering Professional</div>
+            <div class="cert-card-issuer">IBM (Coursera)</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> IBM-AIE-2023</div>
+          <span class="cert-status permanent"><i class="fas fa-infinity"></i> Permanente</span>
+          <span class="cert-year-badge">2023</span>
+        </div>
+      </a>
+      <a href="certificados/25-ibm-data-science.html" class="cert-card" style="border-color:#054ada;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">📉</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">IBM Data Science Professional</div>
+            <div class="cert-card-issuer">IBM (Coursera)</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> IBM-DS-2022</div>
+          <span class="cert-status permanent"><i class="fas fa-infinity"></i> Permanente</span>
+          <span class="cert-year-badge">2022</span>
+        </div>
+      </a>
+      <a href="certificados/46-tableau-specialist.html" class="cert-card" style="border-color:#f39c12;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">📊</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">Tableau Desktop Specialist</div>
+            <div class="cert-card-issuer">Tableau / Salesforce</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> TDS-2023</div>
+          <span class="cert-status valid"><i class="fas fa-check-circle"></i> Válido</span>
+          <span class="cert-year-badge">2023</span>
+        </div>
+      </a>
+      <a href="certificados/47-deep-learning-coursera.html" class="cert-card" style="border-color:#0080ff;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🧬</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">Deep Learning Specialization</div>
+            <div class="cert-card-issuer">DeepLearning.AI (Coursera)</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> DLS-2022-FNA</div>
+          <span class="cert-status permanent"><i class="fas fa-infinity"></i> Permanente</span>
+          <span class="cert-year-badge">2022</span>
+        </div>
+      </a>
+      <a href="certificados/48-google-it-support.html" class="cert-card" style="border-color:#4285f4;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🖥️</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">Google IT Support Professional</div>
+            <div class="cert-card-issuer">Google (Coursera)</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> GITS-2019-FNA</div>
+          <span class="cert-status permanent"><i class="fas fa-infinity"></i> Permanente</span>
+          <span class="cert-year-badge">2019</span>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <!-- ── PROGRAMACIÓN ── -->
+  <div class="cert-category" data-cat="prog">
+    <div class="cat-header">
+      <div class="cat-icon"><i class="fas fa-code"></i></div>
+      <div class="cat-title-txt">Programación & Desarrollo</div>
+      <div class="cat-count">5 certificados</div>
+    </div>
+    <div class="cert-grid">
+      <a href="certificados/27-meta-backend.html" class="cert-card" style="border-color:#0668e1;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">📱</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">Meta Back-End Developer</div>
+            <div class="cert-card-issuer">Meta (Coursera)</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> META-BED-2023</div>
+          <span class="cert-status permanent"><i class="fas fa-infinity"></i> Permanente</span>
+          <span class="cert-year-badge">2023</span>
+        </div>
+      </a>
+      <a href="certificados/28-meta-frontend.html" class="cert-card" style="border-color:#0668e1;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🎨</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">Meta Front-End Developer</div>
+            <div class="cert-card-issuer">Meta (Coursera)</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> META-FED-2022</div>
+          <span class="cert-status permanent"><i class="fas fa-infinity"></i> Permanente</span>
+          <span class="cert-year-badge">2022</span>
+        </div>
+      </a>
+      <a href="certificados/33-python-pcep.html" class="cert-card" style="border-color:#3776ab;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🐍</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">Python PCEP – Entry Level</div>
+            <div class="cert-card-issuer">Python Institute</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> PCEP-2019-FNA</div>
+          <span class="cert-status permanent"><i class="fas fa-infinity"></i> Permanente</span>
+          <span class="cert-year-badge">2019</span>
+        </div>
+      </a>
+      <a href="certificados/34-python-pcpp.html" class="cert-card" style="border-color:#3776ab;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🐍</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">Python PCPP – Professional Level</div>
+            <div class="cert-card-issuer">Python Institute</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> PCPP-2021-FNA</div>
+          <span class="cert-status permanent"><i class="fas fa-infinity"></i> Permanente</span>
+          <span class="cert-year-badge">2021</span>
+        </div>
+      </a>
+      <a href="certificados/35-java-oracle.html" class="cert-card" style="border-color:#f80000;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">☕</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">Java SE 17 Developer (OCP)</div>
+            <div class="cert-card-issuer">Oracle Corporation</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> OCP-JAVA-2023</div>
+          <span class="cert-status permanent"><i class="fas fa-infinity"></i> Permanente</span>
+          <span class="cert-year-badge">2023</span>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <!-- ── METODOLOGÍAS ÁGILES ── -->
+  <div class="cert-category" data-cat="agile">
+    <div class="cat-header">
+      <div class="cat-icon"><i class="fas fa-sync-alt"></i></div>
+      <div class="cat-title-txt">Metodologías Ágiles & Gestión</div>
+      <div class="cat-count">4 certificados</div>
+    </div>
+    <div class="cert-grid">
+      <a href="certificados/29-scrummaster.html" class="cert-card" style="border-color:#27ae60;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">♻️</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">Certified ScrumMaster® (CSM)</div>
+            <div class="cert-card-issuer">Scrum Alliance</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> CSM-2021-FA</div>
+          <span class="cert-status valid"><i class="fas fa-check-circle"></i> Válido</span>
+          <span class="cert-year-badge">2021</span>
+        </div>
+      </a>
+      <a href="certificados/30-safe-agilist.html" class="cert-card" style="border-color:#9b59b6;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">📐</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">SAFe Agilist 6.0 (SA)</div>
+            <div class="cert-card-issuer">Scaled Agile</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> SAFe-SA-2024</div>
+          <span class="cert-status valid"><i class="fas fa-check-circle"></i> Válido</span>
+          <span class="cert-year-badge">2024</span>
+        </div>
+      </a>
+      <a href="certificados/31-scrum-foundation.html" class="cert-card" style="border-color:#27ae60;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🎯</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">Scrum Foundation Professional (SFPC)</div>
+            <div class="cert-card-issuer">CertiProf</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> SFPC-2020-FNA</div>
+          <span class="cert-status permanent"><i class="fas fa-infinity"></i> Permanente</span>
+          <span class="cert-year-badge">2020</span>
+        </div>
+      </a>
+      <a href="certificados/32-itil.html" class="cert-card" style="border-color:#c0392b;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">📋</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">ITIL® 4 Foundation</div>
+            <div class="cert-card-issuer">Axelos / PeopleCert</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> ITIL4-2022-FNA</div>
+          <span class="cert-status permanent"><i class="fas fa-infinity"></i> Permanente</span>
+          <span class="cert-year-badge">2022</span>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <!-- ── IDIOMAS ── -->
+  <div class="cert-category" data-cat="lang">
+    <div class="cat-header">
+      <div class="cat-icon"><i class="fas fa-language"></i></div>
+      <div class="cat-title-txt">Idiomas</div>
+      <div class="cat-count">3 certificados</div>
+    </div>
+    <div class="cert-grid">
+      <a href="certificados/36-ingles-b2.html" class="cert-card" style="border-color:#c0392b;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🇬🇧</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">Cambridge B2 First (FCE)</div>
+            <div class="cert-card-issuer">Cambridge Assessment English</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> CAM-B2-2022</div>
+          <span class="cert-status valid"><i class="fas fa-check-circle"></i> Válido</span>
+          <span class="cert-year-badge">2022</span>
+        </div>
+      </a>
+      <a href="certificados/37-ingles-tecnico.html" class="cert-card" style="border-color:#d4a843;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🔤</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">Inglés Técnico para TI</div>
+            <div class="cert-card-issuer">UNHEVAL – Centro de Idiomas</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> UNHE-ENGTI-2021</div>
+          <span class="cert-status permanent"><i class="fas fa-infinity"></i> Permanente</span>
+          <span class="cert-year-badge">2021</span>
+        </div>
+      </a>
+      <a href="certificados/38-english-efset.html" class="cert-card" style="border-color:#c0392b;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🌐</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">EF SET English Certificate 68/100 (C1)</div>
+            <div class="cert-card-issuer">EF Education First</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> EFSET-2023-FNA</div>
+          <span class="cert-status permanent"><i class="fas fa-infinity"></i> Permanente</span>
+          <span class="cert-year-badge">2023</span>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <!-- ── ACADÉMICO ── -->
+  <div class="cert-category" data-cat="edu">
+    <div class="cat-header">
+      <div class="cat-icon"><i class="fas fa-graduation-cap"></i></div>
+      <div class="cat-title-txt">Títulos & Reconocimientos Académicos</div>
+      <div class="cat-count">7 certificados</div>
+    </div>
+    <div class="cert-grid">
+      <a href="certificados/39-unheval-titulo.html" class="cert-card" style="border-color:#d4a843;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🎓</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">Título Profesional – Ing. de Sistemas</div>
+            <div class="cert-card-issuer">UNHEVAL – Huánuco, Perú</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> Resolución Rectoral 2021</div>
+          <span class="cert-status official"><i class="fas fa-university"></i> Oficial</span>
+          <span class="cert-year-badge">2021</span>
+        </div>
+      </a>
+      <a href="certificados/40-unheval-bachiller.html" class="cert-card" style="border-color:#d4a843;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">📜</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">Bachiller en Ingeniería de Sistemas</div>
+            <div class="cert-card-issuer">UNHEVAL – Huánuco, Perú</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> Promedio: 17.8/20</div>
+          <span class="cert-status official"><i class="fas fa-university"></i> Oficial</span>
+          <span class="cert-year-badge">2021</span>
+        </div>
+      </a>
+      <a href="certificados/41-unheval-prog-clubes.html" class="cert-card" style="border-color:#d4a843;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">💻</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">Presidente Club de Programación</div>
+            <div class="cert-card-issuer">UNHEVAL – Huánuco, Perú</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> 2019 – 2020</div>
+          <span class="cert-status official"><i class="fas fa-university"></i> Oficial</span>
+          <span class="cert-year-badge">2020</span>
+        </div>
+      </a>
+      <a href="certificados/42-unheval-investigacion.html" class="cert-card" style="border-color:#d4a843;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🔬</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">Semillero de Investigación en IA</div>
+            <div class="cert-card-issuer">UNHEVAL – Huánuco, Perú</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> 2020 – 2021</div>
+          <span class="cert-status official"><i class="fas fa-university"></i> Oficial</span>
+          <span class="cert-year-badge">2021</span>
+        </div>
+      </a>
+      <a href="certificados/43-leoncio-prado-diploma.html" class="cert-card" style="border-color:#2ecc71;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🏫</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">Diploma de Educación Secundaria</div>
+            <div class="cert-card-issuer">GUE Leoncio Prado</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> Huánuco, Perú</div>
+          <span class="cert-status official"><i class="fas fa-university"></i> Oficial</span>
+          <span class="cert-year-badge">2015</span>
+        </div>
+      </a>
+      <a href="certificados/44-olimpiada-matematica.html" class="cert-card" style="border-color:#2ecc71;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🥇</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">1er Puesto – Olimpiada Regional de Matemáticas</div>
+            <div class="cert-card-issuer">UGEL Huánuco</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> Huánuco, Perú</div>
+          <span class="cert-status award"><i class="fas fa-trophy"></i> Premio</span>
+          <span class="cert-year-badge">2014</span>
+        </div>
+      </a>
+      <a href="certificados/45-leoncio-prado-mejor-promedio.html" class="cert-card" style="border-color:#2ecc71;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">⭐</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">Mejor Promedio de Promoción 2015</div>
+            <div class="cert-card-issuer">GUE Leoncio Prado</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> Huánuco, Perú</div>
+          <span class="cert-status award"><i class="fas fa-star"></i> Reconocimiento</span>
+          <span class="cert-year-badge">2015</span>
+        </div>
+      </a>
+      <a href="certificados/50-hackaton-bcp.html" class="cert-card" style="border-color:#d4a843;">
+        <div class="cert-card-header">
+          <div class="cert-emoji-big">🏆</div>
+          <div class="cert-card-meta">
+            <div class="cert-card-name">1er Lugar – Hackathon BCP Innova 2021</div>
+            <div class="cert-card-issuer">Banco de Crédito del Perú</div>
+          </div>
+        </div>
+        <div class="cert-card-body">
+          <div class="cert-card-id"><i class="fas fa-barcode"></i> Categoría: Fintech Solutions</div>
+          <span class="cert-status award"><i class="fas fa-trophy"></i> Premio</span>
+          <span class="cert-year-badge">2021</span>
+        </div>
+      </a>
+    </div>
+  </div>
+
+</div><!-- /certs-body -->
+
+<footer style="background:#0a1628;border-top:1px solid rgba(212,168,67,0.15);padding:22px 40px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;font-size:0.8rem;color:var(--muted);">
+  <div>© 2026 <strong style="color:var(--accent)">Frank Niler Ambrosio Sanchez</strong> · Ing. Sistemas UNHEVAL</div>
+  <div style="display:flex;gap:20px;">
+    <a href="cv.html" style="color:var(--accent);text-decoration:none;font-weight:600;"><i class="fas fa-file-alt"></i> Ver CV</a>
+    <a href="index.html" style="color:var(--accent);text-decoration:none;font-weight:600;"><i class="fas fa-arrow-left"></i> Inicio</a>
+  </div>
+</footer>
+
+  <!-- Scripts -->
+  <script src="js/certificados.js"></script>
+</body>
+</html>
